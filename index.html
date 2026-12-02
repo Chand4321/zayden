@@ -10,7 +10,6 @@
     <meta name="keywords"
         content="ZAYDEN, Nallasopara attar shop, Nallasopara perfume shop, luxury perfume store, fragrance boutique, perfume near me, oud perfume, buy perfume">
 
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ZAYDEN Perfumes — Home</title>
     <link rel="icon" href="zyden_logo_siteicon.jpeg" type="image/x-icon">
@@ -137,7 +136,6 @@
             <div class="flex gap-4">
                 <a href="shop.html" class="btn-gold px-7 py-3 rounded-xl">Shop Collection</a>
                 <a href="story.html" class="glass px-7 py-3 rounded-xl">Discover Story</a>
-
             </div>
         </div>
 
@@ -150,7 +148,6 @@
         </div>
     </section>
 
-    <!-- FEATURED -->
     <!-- FEATURED EXCLUSIVES -->
     <section class="px-8 md:px-16 py-20">
         <div class="flex flex-col sm:flex-row sm:justify-between mb-12">
@@ -159,7 +156,7 @@
                     Featured Exclusives
                 </h2>
                 <p class="text-gray-400 text-sm">
-                    Limited edition combos — crafted for maximum value & luxury
+                    Limited edition blends & combos — crafted for maximum value & luxury
                 </p>
             </div>
             <a href="shop.html" class="mt-4 sm:mt-0 text-sm gold hover:underline">
@@ -168,6 +165,86 @@
         </div>
 
         <div class="grid md:grid-cols-3 gap-10">
+
+            <!-- NEW: MUSK E TAHARA + JANNAT UL FIRDAUS -->
+            <div class="glass rounded-2xl p-6 product-card relative overflow-hidden card-hover">
+
+                <div class="absolute -top-20 -right-20 w-56 h-56 bg-amber-600/30 blur-3xl rounded-full"></div>
+
+                <span
+                    class="absolute top-4 right-4 z-20 bg-gradient-to-r from-amber-700 to-amber-500 text-xs px-3 py-1 rounded-full tracking-wide">
+                    ATTAR BLEND
+                </span>
+
+                <div class="relative z-10">
+                    <img src="shop_imgs/rollons/musk_tahara_firdaus.png" class="mx-auto h-48 object-contain">
+                </div>
+
+                <div class="relative z-10 text-center mt-4">
+                    <h3 class="font-semibold text-lg mb-1">
+                        Musk e Tahara <span class="gold">+ Jannat ul Firdaus</span>
+                    </h3>
+
+                    <p class="text-gray-400 text-xs mb-4">
+                        Pure, alcohol-free signature attar blend
+                    </p>
+
+                    <div class="flex justify-center items-center gap-3 mb-5">
+                        <select id="size-musk-firdaus-home"
+                            onchange="document.getElementById('price-musk-firdaus-home').textContent = '₹' + this.value"
+                            class="bg-[#111] border border-yellow-500/30 text-gray-200 text-xs rounded-lg px-3 py-1.5 outline-none">
+                            <option value="299" data-size="6ml">6ml — ₹299</option>
+                            <option value="399" data-size="12ml">12ml — ₹399</option>
+                        </select>
+                        <span id="price-musk-firdaus-home" class="gold text-xl font-bold">₹299</span>
+                    </div>
+
+                    <button class="btn-gold px-6 py-3 rounded-xl text-xs tracking-wide w-full"
+                        onclick='const s=document.getElementById("size-musk-firdaus-home"); addToCart("Musk e Tahara + Jannat ul Firdaus", Number(s.value), s.options[s.selectedIndex].dataset.size)'>
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- NEW: JANNAT UL FIRDAUS + WHITE OUD -->
+            <div class="glass rounded-2xl p-6 product-card relative overflow-hidden card-hover">
+
+                <div class="absolute -top-20 -right-20 w-56 h-56 bg-purple-600/30 blur-3xl rounded-full"></div>
+
+                <span
+                    class="absolute top-4 right-4 z-20 bg-gradient-to-r from-purple-700 to-purple-500 text-xs px-3 py-1 rounded-full tracking-wide">
+                    ATTAR BLEND
+                </span>
+
+                <div class="relative z-10">
+                    <img src="shop_imgs/rollons/firdaus_white_oud.png" class="mx-auto h-48 object-contain">
+                </div>
+
+                <div class="relative z-10 text-center mt-4">
+                    <h3 class="font-semibold text-lg mb-1">
+                        Jannat ul Firdaus <span class="gold">+ White Oud</span>
+                    </h3>
+
+                    <p class="text-gray-400 text-xs mb-4">
+                        Rich woody oud fused with classic floral notes
+                    </p>
+
+                    <div class="flex justify-center items-center gap-3 mb-5">
+                        <select id="size-firdaus-oud-home"
+                            onchange="document.getElementById('price-firdaus-oud-home').textContent = '₹' + this.value"
+                            class="bg-[#111] border border-yellow-500/30 text-gray-200 text-xs rounded-lg px-3 py-1.5 outline-none">
+                            <option value="199" data-size="6ml">6ml — ₹199</option>
+                            <option value="299" data-size="12ml">12ml — ₹299</option>
+                        </select>
+                        <span id="price-firdaus-oud-home" class="gold text-xl font-bold">₹199</span>
+                    </div>
+
+                    <button class="btn-gold px-6 py-3 rounded-xl text-xs tracking-wide w-full"
+                        onclick='const s=document.getElementById("size-firdaus-oud-home"); addToCart("Jannat ul Firdaus + White Oud", Number(s.value), s.options[s.selectedIndex].dataset.size)'>
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
 
             <!-- ROLL ON COMBO -->
             <div class="glass rounded-2xl p-6 product-card relative overflow-hidden card-hover">
@@ -314,7 +391,6 @@
         Added to cart ✓
     </div>
 
-
     <footer class="relative mt-24 border-t border-white/10 overflow-hidden bg-[#050505]">
         <!-- Subtle Ambient Gold Glow -->
         <div
@@ -402,6 +478,7 @@
 
         </div>
     </footer>
+
     <script>
         /* MOBILE MENU */
         menuBtn.onclick = () => mobileNav.classList.toggle("hidden");
@@ -481,15 +558,13 @@
       "logo": "https://www.noirfragrances.com/imgs/logo.png",
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+91 96047-04450
-",
+        "telephone": "+91 96047-04450",
         "contactType": "customer service",
         "email": "zaydenperfume@gmail.com"
       },
       "sameAs": [
         "https://www.instagram.com/zayden_perfume",
-        "https://wa.me/9196047-04450
-"
+        "https://wa.me/919604704450"
       ]
     }
     </script>
@@ -500,13 +575,11 @@
       "@type": "Store",
       "name": "ZAYDEN — Downtown",
       "image": "https://zayden.in/poster.png",
-      "telephone": "+91 96047-04450
-",
+      "telephone": "+91 96047-04450",
       "email": "zaydenperfume@gmail.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Shop no. 14/15 Avadhut apt, Ram nagar, Near Ideal Meet point resturant, Nallasopara east 
-",
+        "streetAddress": "Shop no. 14/15 Avadhut apt, Ram nagar, Near Ideal Meet point resturant, Nallasopara east",
         "addressLocality": "Nallasopara East",
         "addressRegion": "Mumbai",
         "postalCode": "401209",
@@ -525,14 +598,13 @@
       "@type": "Store",
       "name": "ZAYDEN — Sopara",
       "image": "https://zayden.in/poster.png",
-      "telephone": "+91 96047-04450
-",
+      "telephone": "+91 96047-04450",
       "email": "zaydenperfume@gmail.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Shop no. 15 City Market, Burhan chawk, Sopara gao, Nallasopara west",
         "addressLocality": "Nallasopara West",
-        "addressRegion": Mumbai,
+        "addressRegion": "Mumbai",
         "postalCode": "401209",
         "addressCountry": "India"
       },
@@ -543,7 +615,5 @@
     }
     </script>
 
-
 </body>
-
 </html>
